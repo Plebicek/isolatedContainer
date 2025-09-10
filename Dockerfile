@@ -1,0 +1,1 @@
+FROM amazoncorretto:24-alpine-jdk
